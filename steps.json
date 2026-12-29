@@ -9,6 +9,11 @@
    "version": 29,
    "size": 106915,
    "what": "Stairs: walk up and down from any side, without jumping"
+  },
+  {
+   "version": 30,
+   "size": 387791,
+   "what": "Portals! Switch them on when you set up a game. Now and then a portal opens; whoever steps through takes everyone along to another map."
   }
  ]
 }
