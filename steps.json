@@ -4,6 +4,11 @@
    "version": 28,
    "size": 52587781,
    "what": "Samurai Mountain, a very large new map with a great house on top. Objectives now has an attacking and a defending team that change over."
+  },
+  {
+   "version": 29,
+   "size": 106915,
+   "what": "Stairs: walk up and down from any side, without jumping"
   }
  ]
 }
