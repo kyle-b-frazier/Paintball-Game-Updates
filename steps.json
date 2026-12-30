@@ -34,6 +34,11 @@
    "version": 34,
    "size": 130515,
    "what": "Portals come more reliably, and you choose how often: off, sometimes or often. No more overlapping text when you change the game while playing."
+  },
+  {
+   "version": 35,
+   "size": 329735,
+   "what": "Play with an Xbox or PlayStation controller. Bots now drive and fly, and can take the wheel while you work the turret."
   }
  ]
 }
