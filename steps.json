@@ -24,6 +24,11 @@
    "version": 32,
    "size": 147379,
    "what": "Players are lit better in deep shade on Ultra maps, and the game is ready for private Ultra maps"
+  },
+  {
+   "version": 33,
+   "size": 63855673,
+   "what": "Choosing a game is much easier: missions, team games in three steps, and maps as pictures. New: Grand Central (Ultra), for strong computers with Graphics on High."
   }
  ]
 }
