@@ -29,6 +29,11 @@
    "version": 33,
    "size": 63855673,
    "what": "Choosing a game is much easier: missions, team games in three steps, and maps as pictures. New: Grand Central (Ultra), for strong computers with Graphics on High."
+  },
+  {
+   "version": 34,
+   "size": 130515,
+   "what": "Portals come more reliably, and you choose how often: off, sometimes or often. No more overlapping text when you change the game while playing."
   }
  ]
 }
