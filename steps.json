@@ -19,6 +19,11 @@
    "version": 31,
    "size": 92454161,
    "what": "Old Forest: a trial of Ultra graphics, with live sunlight through real looking trees. For strong computers with Graphics on High."
+  },
+  {
+   "version": 32,
+   "size": 147379,
+   "what": "Players are lit better in deep shade on Ultra maps, and the game is ready for private Ultra maps"
   }
  ]
 }
